@@ -12,6 +12,11 @@ from kivy.app import App
 from kivymd.uix.screen import MDScreen
 from kivy.utils import get_color_from_hex
 from kivy.core.window import Window
+
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
 Window.size = (360,650)
 from Integrated_Api_Function.register import RegisterScreen
 from Integrated_Api_Function.login import LoginScreen
